@@ -1,0 +1,32 @@
+{
+  "before_url": "https://www.drbustillo.com/wp-content/uploads/2018/10/patient-17846-rhinoplasty-before-after.jpg#left",
+  "after_url": "https://www.drbustillo.com/wp-content/uploads/2018/10/patient-17846-rhinoplasty-before-after.jpg#right",
+  "source_page": "https://www.drbustillo.com/before-and-after/rhinoplasty-photos-17846",
+  "case_key": "patient_17846_rhinoplasty_before_after",
+  "notes": "composite split; cv=front/front; delta=11.3",
+  "before_size": [
+    1190,
+    1650
+  ],
+  "after_size": [
+    1191,
+    1650
+  ],
+  "pose_before": {
+    "yaw": 0.024,
+    "pitch": 0.087,
+    "iod": 0.49,
+    "reason": "front"
+  },
+  "pose_after": {
+    "yaw": 0.021,
+    "pitch": 0.077,
+    "iod": 0.479,
+    "reason": "front"
+  },
+  "qc": "mediapipe_yaw_pitch_v1",
+  "case_id": "case_005",
+  "angle": "front",
+  "before": "bustillo_andres/front/case_005/before.jpg",
+  "after": "bustillo_andres/front/case_005/after.jpg"
+}

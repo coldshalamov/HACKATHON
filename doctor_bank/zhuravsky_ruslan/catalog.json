@@ -1,0 +1,322 @@
+[
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/000108-01of10.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/000108-02of10.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "000108_01_02",
+    "notes": "zhuravsky of10 frames 1/2; cv=front/front",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.028,
+      "pitch": 0.007,
+      "iod": 0.388,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.035,
+      "pitch": 0.075,
+      "iod": 0.389,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_001",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_001/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_001/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/000138-01of8.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/000138-02of8.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "000138_01_02",
+    "notes": "zhuravsky of8 frames 1/2; cv=front/front",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.001,
+      "pitch": 0.084,
+      "iod": 0.458,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.031,
+      "pitch": 0.077,
+      "iod": 0.448,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_002",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_002/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_002/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00020-01of10.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00020-02of10.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "00020_01_02",
+    "notes": "zhuravsky of10 frames 1/2; cv=front/front",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.012,
+      "pitch": 0.092,
+      "iod": 0.454,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.003,
+      "pitch": 0.055,
+      "iod": 0.469,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_003",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_003/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_003/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00035-01of10.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00035-02of10.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "00035_01_02",
+    "notes": "zhuravsky of10 frames 1/2; cv=front/front",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.043,
+      "pitch": 0.032,
+      "iod": 0.467,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.03,
+      "pitch": 0.05,
+      "iod": 0.466,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_004",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_004/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_004/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/0008-01of10.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/0008-02of10.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "0008_01_02",
+    "notes": "zhuravsky of10 frames 1/2; cv=front/front",
+    "before_size": [
+      500,
+      1033
+    ],
+    "after_size": [
+      500,
+      1033
+    ],
+    "pose_before": {
+      "yaw": 0.027,
+      "pitch": 0.016,
+      "iod": 0.693,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.003,
+      "pitch": 0.029,
+      "iod": 0.716,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_005",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_005/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_005/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/0009-01of10.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/0009-02of10.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "0009_01_02",
+    "notes": "zhuravsky of10 frames 1/2; cv=front/front",
+    "before_size": [
+      500,
+      1033
+    ],
+    "after_size": [
+      500,
+      1033
+    ],
+    "pose_before": {
+      "yaw": 0.007,
+      "pitch": 0.018,
+      "iod": 0.716,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.013,
+      "pitch": 0.039,
+      "iod": 0.713,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_006",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_006/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_006/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00090-01of8.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00090-02of8.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "00090_01_02",
+    "notes": "zhuravsky of8 frames 1/2; cv=front/front",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.007,
+      "pitch": 0.046,
+      "iod": 0.486,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.011,
+      "pitch": 0.041,
+      "iod": 0.456,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_007",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_007/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_007/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00053-01of6.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00053-02of6.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "00053_01_02",
+    "notes": "zhuravsky of6 frames 1/2; cv=front/front",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.055,
+      "pitch": 0.064,
+      "iod": 0.513,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.024,
+      "pitch": 0.052,
+      "iod": 0.531,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_008",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_008/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_008/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00063-01of6.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00063-02of6.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "00063_01_02",
+    "notes": "zhuravsky of6 frames 1/2; cv=front/front",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.07,
+      "pitch": 0.056,
+      "iod": 0.468,
+      "reason": "front"
+    },
+    "pose_after": {
+      "yaw": 0.03,
+      "pitch": 0.085,
+      "iod": 0.457,
+      "reason": "front"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_009",
+    "angle": "front",
+    "before": "zhuravsky_ruslan/front/case_009/before.jpg",
+    "after": "zhuravsky_ruslan/front/case_009/after.jpg"
+  },
+  {
+    "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00048-01of6.jpg",
+    "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/00048-02of6.jpg",
+    "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+    "case_key": "00048_01_02",
+    "notes": "zhuravsky of6 frames 1/2; cv=side/side",
+    "before_size": [
+      600,
+      782
+    ],
+    "after_size": [
+      600,
+      782
+    ],
+    "pose_before": {
+      "yaw": 0.855,
+      "pitch": 0.092,
+      "iod": 0.172,
+      "reason": "side"
+    },
+    "pose_after": {
+      "yaw": 0.866,
+      "pitch": 0.058,
+      "iod": 0.176,
+      "reason": "side"
+    },
+    "qc": "mediapipe_yaw_pitch_v1",
+    "case_id": "case_001",
+    "angle": "side",
+    "before": "zhuravsky_ruslan/side/case_001/before.jpg",
+    "after": "zhuravsky_ruslan/side/case_001/after.jpg"
+  }
+]

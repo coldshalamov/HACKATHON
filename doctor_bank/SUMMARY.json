@@ -1,0 +1,44 @@
+{
+  "doctors": [
+    {
+      "name": "Dr. Andres Bustillo, MD, FACS",
+      "slug": "bustillo_andres",
+      "location": "Miami / Coral Gables, FL",
+      "website": "https://www.drbustillo.com/",
+      "front_cases": 19,
+      "side_cases": 1,
+      "total_cases": 20,
+      "quality_rules": [
+        "MediaPipe face pose: true front or true L/R profile only",
+        "Rejects 3/4 oblique (medium yaw) and worm's-eye (high pitch)",
+        "Before and after must share the same angle class"
+      ]
+    },
+    {
+      "name": "Dr. Ruslan Zhuravsky, MD",
+      "slug": "zhuravsky_ruslan",
+      "location": "Miami, FL",
+      "website": "https://zfaceplasticsurgery.com/",
+      "front_cases": 9,
+      "side_cases": 1,
+      "total_cases": 10,
+      "quality_rules": [
+        "MediaPipe face pose: true front or true L/R profile only",
+        "Rejects 3/4 oblique (medium yaw) and worm's-eye (high pitch)",
+        "Before and after must share the same angle class"
+      ]
+    }
+  ],
+  "total_pairs": 30,
+  "qc": {
+    "scanned": 54,
+    "kept": 30,
+    "rejected": 24,
+    "reasons": {
+      "no_face|no_face|reject": 17,
+      "no_face|side|reject": 1,
+      "oblique_or_weird_yaw|oblique_or_weird_yaw|reject": 4,
+      "side|no_face|reject": 2
+    }
+  }
+}
