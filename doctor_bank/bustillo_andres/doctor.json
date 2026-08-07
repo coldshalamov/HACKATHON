@@ -1,0 +1,14 @@
+{
+  "name": "Dr. Andres Bustillo, MD, FACS",
+  "slug": "bustillo_andres",
+  "location": "Miami / Coral Gables, FL",
+  "website": "https://www.drbustillo.com/",
+  "front_cases": 19,
+  "side_cases": 1,
+  "total_cases": 20,
+  "quality_rules": [
+    "MediaPipe face pose: true front or true L/R profile only",
+    "Rejects 3/4 oblique (medium yaw) and worm's-eye (high pitch)",
+    "Before and after must share the same angle class"
+  ]
+}

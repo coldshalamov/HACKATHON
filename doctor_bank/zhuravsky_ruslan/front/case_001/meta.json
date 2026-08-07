@@ -1,0 +1,32 @@
+{
+  "before_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/000108-01of10.jpg",
+  "after_url": "https://zfaceplasticsurgery.com/wp-content/uploads/2023/08/000108-02of10.jpg",
+  "source_page": "https://zfaceplasticsurgery.com/before-after-gallery/rhinoplasty/",
+  "case_key": "000108_01_02",
+  "notes": "zhuravsky of10 frames 1/2; cv=front/front",
+  "before_size": [
+    600,
+    782
+  ],
+  "after_size": [
+    600,
+    782
+  ],
+  "pose_before": {
+    "yaw": 0.028,
+    "pitch": 0.007,
+    "iod": 0.388,
+    "reason": "front"
+  },
+  "pose_after": {
+    "yaw": 0.035,
+    "pitch": 0.075,
+    "iod": 0.389,
+    "reason": "front"
+  },
+  "qc": "mediapipe_yaw_pitch_v1",
+  "case_id": "case_001",
+  "angle": "front",
+  "before": "zhuravsky_ruslan/front/case_001/before.jpg",
+  "after": "zhuravsky_ruslan/front/case_001/after.jpg"
+}
